@@ -19,8 +19,12 @@
       "dest": "/server/server.js"
     },
     {
+      "src": "/(assets/.*|.*\\.(js|css|svg|png|jpg|jpeg|ico|json|txt|woff2?))$",
+      "dest": "/client/$1"
+    },
+    {
       "src": "/(.*)",
-      "dest": "/client/dist/$1"
+      "dest": "/client/index.html"
     }
   ]
 }
